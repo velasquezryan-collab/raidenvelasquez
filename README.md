@@ -1,4 +1,4 @@
-# Raiden Velasquez — Recruiting Showcase
+# Raiden Velasquez: Recruiting Showcase
 
 Personal recruiting page for **Raiden Velasquez**, WR #11, Orange Lutheran High School, Class of 2029.
 
@@ -6,20 +6,21 @@ Built to be shared with college coaches. Hosted via GitHub Pages.
 
 ## What's inside
 
-- `index.html` — the full recruiting showcase page (stats, film, school info, contact)
+- `index.html`: the full recruiting showcase page (stats, film, school info, contact)
 
-## Stats (2026 Season, through 6 games, MaxPreps)
+## Stats (2026 Sophomore Season, final, 10 games, MaxPreps)
 
 | Stat | Total |
 |------|-------|
-| Receptions | 19 |
-| Receiving Yards | 383 |
-| Receiving TDs | 5 |
-| YPC | 20.2 (No. 1 in the Trinity League, min. 15 rec) |
+| Receptions | 28 |
+| Receiving Yards | 491 |
+| Receiving TDs | 6 |
+| YPC | 17.5 (No. 2 in the Trinity League, min. 15 rec) |
+| Yards Per Game | 49.1 |
 
 LA Times Top Performer, Oct 3, 2026 (Eric Sondheimer): "Caught four passes for 153 yards and three touchdowns in win over Servite."
 
-## Stats (2025–26 Freshman Season)
+## Stats (2025-26 Freshman Season)
 
 | Stat | Total |
 |------|-------|
@@ -28,7 +29,7 @@ LA Times Top Performer, Oct 3, 2026 (Eric Sondheimer): "Caught four passes for 1
 | Receiving TDs | 4 |
 | YPC | 15.1 |
 
-**Only starting varsity freshman in the Trinity League in 2025–26. Leads the league in yards per catch in 2026.**
+**Only starting varsity freshman in the Trinity League in 2025-26. No. 2 in the league in yards per catch in 2026. Two varsity seasons: 45 catches, 748 yards, 10 TD.**
 
 ## Links
 
