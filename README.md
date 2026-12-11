@@ -29,7 +29,7 @@ LA Times Top Performer, Oct 3, 2026 (Eric Sondheimer): "Caught four passes for 1
 | Receiving TDs | 4 |
 | YPC | 15.1 |
 
-**Only starting varsity freshman in the Trinity League in 2025-26. No. 2 in the league in yards per catch in 2026. Two varsity seasons: 45 catches, 748 yards, 10 TD.**
+**No. 2 in the Trinity League in yards per catch in 2026. Two varsity seasons: 45 catches, 748 yards, 10 TD.**
 
 ## Links
 
