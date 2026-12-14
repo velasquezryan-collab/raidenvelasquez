@@ -18,6 +18,8 @@ Built to be shared with college coaches. Hosted via GitHub Pages.
 | YPC | 17.5 (No. 2 in the Trinity League, min. 15 rec) |
 | Yards Per Game | 49.1 |
 
+Second Team All-Trinity League, Offense, 2026.
+
 LA Times Top Performer, Oct 3, 2026 (Eric Sondheimer): "Caught four passes for 153 yards and three touchdowns in win over Servite."
 
 ## Stats (2025-26 Freshman Season)
